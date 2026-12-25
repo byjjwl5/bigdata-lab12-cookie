@@ -1,0 +1,35 @@
+==========================================================================
+任务一：分页翻页爬取 —— https://quotes.toscrape.com
+==========================================================================
+
+【方式一】点击 Next 按钮翻页（终止条件：li.next a 不存在）
+  第  1 页：10 条 | 首条作者：Albert Einstein
+  第  2 页：10 条 | 首条作者：Marilyn Monroe
+  第  3 页：10 条 | 首条作者：Pablo Neruda
+  第  4 页：10 条 | 首条作者：Dr. Seuss
+  第  5 页：10 条 | 首条作者：George R.R. Martin
+  第  6 页：10 条 | 首条作者：Jane Austen
+  第  7 页：10 条 | 首条作者：Charles Bukowski
+  第  8 页：10 条 | 首条作者：Alfred Tennyson
+  第  9 页：10 条 | 首条作者：Albert Einstein
+  第 10 页：10 条 | 首条作者：J.K. Rowling
+  li.next a 数量为 0 —— 已是最后一页，循环终止
+  方式一合计：10 页，100 条
+
+【方式二】按地址规律 /page/N/ 翻页（终止条件：页面没有 .quote）
+  第  1 页：10 条 | URL：https://quotes.toscrape.com/page/1/
+  第  2 页：10 条 | URL：https://quotes.toscrape.com/page/2/
+  第  3 页：10 条 | URL：https://quotes.toscrape.com/page/3/
+  第  4 页：10 条 | URL：https://quotes.toscrape.com/page/4/
+  第  5 页：10 条 | URL：https://quotes.toscrape.com/page/5/
+  第  6 页：10 条 | URL：https://quotes.toscrape.com/page/6/
+  第  7 页：10 条 | URL：https://quotes.toscrape.com/page/7/
+  第  8 页：10 条 | URL：https://quotes.toscrape.com/page/8/
+  第  9 页：10 条 | URL：https://quotes.toscrape.com/page/9/
+  第 10 页：10 条 | URL：https://quotes.toscrape.com/page/10/
+  第 11 页：0 条（No quotes found）—— 超出总页数，循环终止
+  方式二合计：10 页，100 条
+
+--------------------------------------------------------------------------
+两种方式结果核对：方式一 100 条唯一，方式二 100 条唯一，差集 0 条
+已保存： C:\Users\60928\WorkBuddy\2026-11-27-09-52-33\bigdata_lab12\data\quotes.csv
